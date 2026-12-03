@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # typo3-vite-skill
 
 Vite build setup, SCSS architecture, and Bootstrap 5 theming for TYPO3 v13+ sitepackage development.
@@ -66,7 +66,7 @@ A failure names the file and the rule: an `MD…` rule for markdownlint, a yamll
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
@@ -102,6 +102,4 @@ This project uses split licensing:
 
 SPDX expression: `(MIT AND CC-BY-SA-4.0)`.
 
-## Maintainer
-
-Maintained by [Netresearch DTT GmbH](https://www.netresearch.de).
+Copyright (c) 2026 [Lufox Digital GmbH](https://www.lufox.de/)
