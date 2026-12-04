@@ -68,11 +68,11 @@ A failure names the file and the rule: an `MD…` rule for markdownlint, a yamll
 
 This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): who holds administrative and write access to this repository and the organisation.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): who holds administrative and write access to this repository and the organisation.
 
 The security assurance case for this skill (threat model, trust boundaries, countermeasures and limits) is in [`docs/SECURITY-ASSURANCE.md`](docs/SECURITY-ASSURANCE.md).
 
@@ -80,7 +80,7 @@ Checks that run on pull requests in this repository:
 
 - Skill Validation (`validate.yml`), Eval Validation (`eval-validate.yml`) and Harness Verification (`harness-verify.yml`), described under [Checks](#checks).
 - Lint (`lint.yml`): the template's call of the same `validate.yml` reusable as Skill Validation, at the reusable's default ShellCheck severity; it reports a second job named `Skill Validation`.
-- Security (`security.yml`): Betterleaks secret scanning, zizmor on the workflow files, Dependency Review, and Composer Audit with Opengrep through `lufox-digital/typo3-ci-workflows`; the [organisation rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast) sets what fails a pull request.
+- Security (`security.yml`): Betterleaks secret scanning, zizmor on the workflow files, Dependency Review, and Composer Audit with Opengrep through `lufox-digital/typo3-ci-workflows`; the [organisation rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast) sets what fails a pull request.
 - Template drift (`check-template-drift.yml`): fails when a file governed by the `skill` template of `lufox-digital/.github` differs from it; `.github/template.yaml` records the template and any intentional drift.
 - OpenSSF Scorecard (`scorecard.yml`): runs on pushes to `main` and `master` and weekly, not on pull requests.
 - Labeler (`labeler.yml`, on `pull_request_target`): applies labels from `.github/labeler.yml` through the shared workflow in `lufox-digital/.github`.
