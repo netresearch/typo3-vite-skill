@@ -3,7 +3,7 @@
 
 # Security Assurance Case
 
-This document states what users of the typo3-vite skill can and cannot expect in terms of security, and argues why the expectations hold. Every claim names the file that supports it. Vulnerabilities are reported privately as described in the [organisation security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+This document states what users of the typo3-vite skill can and cannot expect in terms of security, and argues why the expectations hold. Every claim names the file that supports it. Vulnerabilities are reported privately as described in the [organisation security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 ## What the project ships
 
@@ -69,7 +69,7 @@ Branch protection on `main` (a repository setting) requires a pull request, sign
 | CWE-942 permissive cross-domain policy | Vite dev server configuration in the user's project | `allowedHosts` and `cors` list the DDEV domain instead of `true`, so other websites cannot reach the dev server through DNS rebinding or cross-origin requests (`references/vite-configuration.md`, `SKILL.md` "Dev Server `allowedHosts` Trap"). |
 | CWE-78 OS command injection | Shell commands in the references | The commands take no input from files or the network except the `<host>` placeholder the user fills in; no command string is evaluated. `npm run hmr` runs a script the user's own `package.json` defines. |
 | CWE-798 credential exposure | Commits to this repository | GitHub secret scanning with push protection is enabled for the repository. No file reads or stores credentials. |
-| CWE-829 inclusion of functionality from an untrusted source | CI workflows | The workflows call shared workflows inside the `netresearch` organisation; those pin third-party actions by commit SHA. |
+| CWE-829 inclusion of functionality from an untrusted source | CI workflows | The workflows call shared workflows inside the `lufox-digital` organisation; those pin third-party actions by commit SHA. |
 | CWE-1104 unmaintained third-party components | Composer dependency and pinned tools | The only package dependency is `netresearch/composer-agent-skill-plugin`, required as `*` in `composer.json`, so every release satisfies the constraint and there is no version for Renovate to raise. Renovate opens update pull requests for the pre-commit hooks pinned in `.pre-commit-config.yaml` (`renovate.json`). |
 
 ## What the skill does not protect against
